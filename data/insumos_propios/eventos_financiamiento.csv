@@ -1,0 +1,16 @@
+año_inicio,año_fin,evento,region,tipo,efecto_esperado_en_registros
+1949,,Inicio de los cruceros CalCOFI (incluye aguas de Baja California),Pacífico,Programa de monitoreo extranjero,Aumento sostenido en el Pacífico norte
+1979,1980.0,Derrame del pozo Ixtoc I (Sonda de Campeche),Golfo de México + Caribe,Derrame petrolero,Pulso de muestreo en el sur del Golfo
+1992,,Creación de la CONABIO y sus convocatorias de inventarios,Ambas,Financiamiento nacional,Aumento de registros de colecciones en los 90
+2000,2001.0,Creación de OBIS (2000) y GBIF (2001),Ambas,Infraestructura de datos,Más publicación de datos antiguos (no de muestreo nuevo)
+2008,,Lanzamiento de iNaturalist (NaturaLista de CONABIO desde 2013),Ambas,Ciencia ciudadana,Aumento de observaciones cerca de la costa y sitios turísticos
+2010,,Derrame de Deepwater Horizon,Golfo de México + Caribe,Derrame petrolero,Pulso de muestreo financiado por EE. UU. (sobre todo en aguas de EE. UU.)
+2010,2019.0,Gulf of Mexico Research Initiative (GoMRI),Golfo de México + Caribe,Financiamiento extranjero,Más registros en el Golfo publicados por EE. UU.
+2013,2014.0,Reforma energética en México,Golfo de México + Caribe,Política económica,Líneas base ambientales de rondas petroleras desde 2015
+2015,2021.0,Consorcio CIGOM (Fondo CONACYT-SENER Hidrocarburos),Golfo de México + Caribe,Financiamiento nacional,Muestreo sobre todo en aguas profundas (>200 m)
+2015,,Inicio de las arribazones masivas de sargazo en el Caribe mexicano,Golfo de México + Caribe,Evento ambiental con financiamiento de monitoreo,Más monitoreo costero en Quintana Roo
+2017,,Decreto del Parque Nacional Revillagigedo,Pacífico,Política de conservación,Expediciones a islas oceánicas (fuera de 0–200 m en su mayoría)
+2019,2020.0,Recortes al presupuesto científico y extinción de fideicomisos públicos,Ambas,Financiamiento nacional,Posible caída de muestreo nacional
+2020,2021.0,Pandemia de COVID-19,Ambas,Restricción de acceso,Caída del trabajo de campo en 2020
+2021,,Crucero GOMECC-4 de NOAA con eDNA,Golfo de México + Caribe,Programa de monitoreo extranjero,Pulso de registros moleculares
+2023,,Expedición eDNA de UNESCO en Revillagigedo,Pacífico,Expedición internacional,Pulso de registros moleculares

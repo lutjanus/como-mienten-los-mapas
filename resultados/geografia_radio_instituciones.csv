@@ -1,0 +1,13 @@
+,Pacífico,Golfo de México + Caribe,Banco de Campeche y Yucatán
+celdas,2492.0,2363.0,1680.0
+% a <20 km de institución,3.13,3.22,2.74
+% a <50 km de institución,12.96,13.54,10.54
+d_costa mediana km,16.05,58.44,94.38
+d_costa p90 km,53.82,188.24,201.64
+% a >50 km de costa,11.92,54.68,69.76
+% celdas 20–200 m a <20 km de inst.,3.11,1.17,0.59
+% sin registros,7.26,30.85,36.67
+% sin registros a >50 km costa,22.22,42.41,43.86
+d_inst mediana km,140.36,123.21,127.47
+exceso a <20 km de institución (veces),7.38,2.88,1.79
+celdas a <20 km de institución,78.0,76.0,46.0

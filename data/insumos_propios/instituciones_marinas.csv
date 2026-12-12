@@ -1,0 +1,49 @@
+nombre,siglas,ciudad,estado,region,tipo,lat,lon
+Centro de Investigación Científica y de Educación Superior de Ensenada,CICESE,Ensenada,Baja California,Pacífico,Centro público de investigación,31.868,-116.666
+Universidad Autónoma de Baja California - Facultad de Ciencias Marinas e Instituto de Investigaciones Oceanológicas,UABC-FCM/IIO,Ensenada,Baja California,Pacífico,Universidad,31.862,-116.663
+INAPESCA - Centro Regional de Investigación Acuícola y Pesquera Ensenada,CRIAP Ensenada,Ensenada,Baja California,Pacífico,Gobierno (pesca),31.84,-116.61
+Centro Intercultural de Estudios de Desiertos y Océanos,CEDO,Puerto Peñasco,Sonora,Pacífico,Estación de campo/ONG,31.3,-113.57
+Universidad de Sonora - DICTUS,UNISON,Hermosillo,Sonora,Pacífico,Universidad,29.083,-110.96
+CIBNOR Unidad Guaymas,CIBNOR Guaymas,Guaymas,Sonora,Pacífico,Centro público de investigación,27.917,-110.9
+INAPESCA - CRIAP Guaymas,CRIAP Guaymas,Guaymas,Sonora,Pacífico,Gobierno (pesca),27.92,-110.89
+Centro de Investigaciones Biológicas del Noroeste,CIBNOR,La Paz,Baja California Sur,Pacífico,Centro público de investigación,24.137,-110.426
+Centro Interdisciplinario de Ciencias Marinas - IPN,CICIMAR,La Paz,Baja California Sur,Pacífico,Universidad,24.105,-110.322
+Universidad Autónoma de Baja California Sur,UABCS,La Paz,Baja California Sur,Pacífico,Universidad,24.102,-110.315
+CICESE Unidad La Paz,CICESE La Paz,La Paz,Baja California Sur,Pacífico,Centro público de investigación,24.14,-110.31
+INAPESCA - CRIAP La Paz,CRIAP La Paz,La Paz,Baja California Sur,Pacífico,Gobierno (pesca),24.15,-110.32
+CIAD Unidad Mazatlán,CIAD Mazatlán,Mazatlán,Sinaloa,Pacífico,Centro público de investigación,23.255,-106.42
+UNAM - Unidad Académica Mazatlán del ICMyL,ICMyL Mazatlán,Mazatlán,Sinaloa,Pacífico,Universidad,23.183,-106.425
+Universidad Autónoma de Sinaloa - Facultad de Ciencias del Mar,UAS-FACIMAR,Mazatlán,Sinaloa,Pacífico,Universidad,23.21,-106.42
+INAPESCA - CRIAP Mazatlán,CRIAP Mazatlán,Mazatlán,Sinaloa,Pacífico,Gobierno (pesca),23.2,-106.43
+Universidad Autónoma de Nayarit - Escuela Nacional de Ingeniería Pesquera,UAN-ENIP,San Blas,Nayarit,Pacífico,Universidad,21.54,-105.28
+Universidad de Guadalajara - Centro Universitario de la Costa,CUCosta,Puerto Vallarta,Jalisco,Pacífico,Universidad,20.7,-105.22
+Universidad de Guadalajara - Centro Universitario de la Costa Sur,CUCSUR,Barra de Navidad/Melaque,Jalisco,Pacífico,Universidad,19.21,-104.68
+Universidad de Colima - Facultad de Ciencias Marinas,UCOL-FACIMAR,Manzanillo,Colima,Pacífico,Universidad,19.1,-104.33
+INAPESCA - CRIAP Manzanillo,CRIAP Manzanillo,Manzanillo,Colima,Pacífico,Gobierno (pesca),19.06,-104.29
+Universidad Autónoma de Guerrero - Facultad de Ecología Marina,UAGro-FEM,Acapulco,Guerrero,Pacífico,Universidad,16.86,-99.88
+Universidad del Mar - Campus Puerto Ángel,UMAR Puerto Ángel,Puerto Ángel,Oaxaca,Pacífico,Universidad,15.668,-96.495
+Universidad del Mar - Campus Huatulco,UMAR Huatulco,Huatulco,Oaxaca,Pacífico,Universidad,15.77,-96.13
+INAPESCA - CRIAP Salina Cruz,CRIAP Salina Cruz,Salina Cruz,Oaxaca,Pacífico,Gobierno (pesca),16.17,-95.2
+El Colegio de la Frontera Sur - Unidad Tapachula,ECOSUR Tapachula,Tapachula,Chiapas,Pacífico,Centro público de investigación,14.9,-92.26
+Universidad Autónoma de Tamaulipas,UAT,Ciudad Victoria/Tampico,Tamaulipas,Golfo de México + Caribe,Universidad,22.27,-97.86
+INAPESCA - CRIAP Tampico,CRIAP Tampico,Tampico,Tamaulipas,Golfo de México + Caribe,Gobierno (pesca),22.23,-97.86
+Universidad Veracruzana - Instituto de Ciencias Marinas y Pesquerías,UV-ICIMAP,Boca del Río,Veracruz,Golfo de México + Caribe,Universidad,19.15,-96.1
+Tecnológico Nacional de México - Campus Boca del Río,TecNM Boca del Río,Boca del Río,Veracruz,Golfo de México + Caribe,Universidad,19.1,-96.11
+INAPESCA - CRIAP Veracruz,CRIAP Veracruz,Veracruz,Veracruz,Golfo de México + Caribe,Gobierno (pesca),19.19,-96.13
+Universidad Veracruzana - Facultad de Ciencias Biológicas Tuxpan,UV Tuxpan,Tuxpan,Veracruz,Golfo de México + Caribe,Universidad,20.95,-97.4
+Universidad Juárez Autónoma de Tabasco,UJAT,Villahermosa,Tabasco,Golfo de México + Caribe,Universidad,17.99,-92.95
+UNAM - Estación El Carmen del ICMyL,ICMyL El Carmen,Ciudad del Carmen,Campeche,Golfo de México + Caribe,Universidad,18.64,-91.83
+Universidad Autónoma del Carmen,UNACAR,Ciudad del Carmen,Campeche,Golfo de México + Caribe,Universidad,18.65,-91.82
+Universidad Autónoma de Campeche - Instituto EPOMEX,UACAM-EPOMEX,San Francisco de Campeche,Campeche,Golfo de México + Caribe,Universidad,19.84,-90.53
+INAPESCA - CRIAP Lerma,CRIAP Lerma,Lerma,Campeche,Golfo de México + Caribe,Gobierno (pesca),19.81,-90.6
+UNAM - Unidad Multidisciplinaria de Docencia e Investigación Sisal,UMDI-Sisal,Sisal,Yucatán,Golfo de México + Caribe,Universidad,21.165,-90.03
+CINVESTAV Unidad Mérida,CINVESTAV Mérida,Mérida,Yucatán,Golfo de México + Caribe,Centro público de investigación,21.03,-89.63
+INAPESCA - CRIAP Yucalpetén,CRIAP Yucalpetén,Progreso,Yucatán,Golfo de México + Caribe,Gobierno (pesca),21.28,-89.66
+UNAM - Unidad Académica de Sistemas Arrecifales Puerto Morelos,ICMyL Puerto Morelos,Puerto Morelos,Quintana Roo,Golfo de México + Caribe,Universidad,20.85,-86.875
+INAPESCA - CRIAP Puerto Morelos,CRIAP Puerto Morelos,Puerto Morelos,Quintana Roo,Golfo de México + Caribe,Gobierno (pesca),20.84,-86.88
+Universidad del Caribe,UNICARIBE,Cancún,Quintana Roo,Golfo de México + Caribe,Universidad,21.2,-86.82
+Universidad de Quintana Roo - Unidad Cozumel,UQROO Cozumel,Cozumel,Quintana Roo,Golfo de México + Caribe,Universidad,20.51,-86.95
+Universidad de Quintana Roo - Unidad Chetumal,UQROO Chetumal,Chetumal,Quintana Roo,Golfo de México + Caribe,Universidad,18.52,-88.27
+El Colegio de la Frontera Sur - Unidad Chetumal,ECOSUR Chetumal,Chetumal,Quintana Roo,Golfo de México + Caribe,Centro público de investigación,18.54,-88.3
+Scripps Institution of Oceanography (EE. UU.),SIO,La Jolla,California,Pacífico,Extranjera cercana,32.867,-117.253
+Texas A&M University-Corpus Christi / Harte Research Institute (EE. UU.),TAMUCC,Corpus Christi,Texas,Golfo de México + Caribe,Extranjera cercana,27.713,-97.325

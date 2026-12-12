@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14
+scipy>=1.11
+statsmodels>=0.14
+patsy>=0.5
+geopandas>=1.0
+shapely>=2.0
+pyogrio>=0.7
+xarray>=2023.10
+netCDF4>=1.6
+ruptures>=1.1
+requests>=2.31
+matplotlib>=3.8

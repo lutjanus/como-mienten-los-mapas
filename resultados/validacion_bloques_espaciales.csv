@@ -1,0 +1,13 @@
+region,escenario,modelo,D2_fuera_de_muestra,rho_spearman,celdas_evaluadas,bloques
+Pacífico,costa = acceso,naturaleza,0.26554727121108,0.45573060646993263,2492,43
+Pacífico,costa = acceso,dinero_acceso,0.31241329009236585,0.5464818253602239,2492,43
+Pacífico,costa = acceso,completo,0.39762168343754345,0.5855117185930655,2492,43
+Pacífico,costa = naturaleza,naturaleza,0.30702137542643715,0.5300554277613025,2492,43
+Pacífico,costa = naturaleza,dinero_acceso,0.2996961683641003,0.48558692665422204,2492,43
+Pacífico,costa = naturaleza,completo,0.3975958825626619,0.5854859852514992,2492,43
+Golfo de México + Caribe,costa = acceso,naturaleza,0.32389665052412375,0.41573078168110983,2363,19
+Golfo de México + Caribe,costa = acceso,dinero_acceso,0.27001730553619063,0.4483808158454096,2363,19
+Golfo de México + Caribe,costa = acceso,completo,0.29412795900844013,0.512211539176496,2363,19
+Golfo de México + Caribe,costa = naturaleza,naturaleza,0.32207110909009673,0.43123921267176696,2363,19
+Golfo de México + Caribe,costa = naturaleza,dinero_acceso,0.22425725074420622,0.4020745631021392,2363,19
+Golfo de México + Caribe,costa = naturaleza,completo,0.293839928744957,0.5122952617120098,2363,19

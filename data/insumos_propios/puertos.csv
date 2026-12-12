@@ -1,0 +1,35 @@
+puerto,estado,region,lat,lon
+Ensenada,Baja California,Pacífico,31.85,-116.63
+San Felipe,Baja California,Pacífico,31.02,-114.83
+Puerto Peñasco,Sonora,Pacífico,31.3,-113.55
+Santa Rosalía,Baja California Sur,Pacífico,27.34,-112.26
+Guaymas,Sonora,Pacífico,27.91,-110.88
+Topolobampo,Sinaloa,Pacífico,25.58,-109.05
+La Paz - Pichilingue,Baja California Sur,Pacífico,24.27,-110.33
+Cabo San Lucas,Baja California Sur,Pacífico,22.88,-109.91
+Mazatlán,Sinaloa,Pacífico,23.2,-106.42
+San Blas,Nayarit,Pacífico,21.54,-105.29
+Puerto Vallarta,Jalisco,Pacífico,20.65,-105.24
+Manzanillo,Colima,Pacífico,19.06,-104.3
+Lázaro Cárdenas,Michoacán,Pacífico,17.94,-102.18
+Acapulco,Guerrero,Pacífico,16.85,-99.9
+Puerto Escondido,Oaxaca,Pacífico,15.86,-97.07
+Huatulco,Oaxaca,Pacífico,15.75,-96.13
+Salina Cruz,Oaxaca,Pacífico,16.16,-95.19
+Puerto Chiapas,Chiapas,Pacífico,14.7,-92.4
+Altamira,Tamaulipas,Golfo de México + Caribe,22.48,-97.86
+Tampico,Tamaulipas,Golfo de México + Caribe,22.22,-97.85
+Tuxpan,Veracruz,Golfo de México + Caribe,20.97,-97.33
+Veracruz,Veracruz,Golfo de México + Caribe,19.2,-96.13
+Alvarado,Veracruz,Golfo de México + Caribe,18.77,-95.76
+Coatzacoalcos,Veracruz,Golfo de México + Caribe,18.15,-94.42
+Dos Bocas,Tabasco,Golfo de México + Caribe,18.42,-93.19
+Frontera,Tabasco,Golfo de México + Caribe,18.54,-92.65
+Ciudad del Carmen,Campeche,Golfo de México + Caribe,18.64,-91.83
+Seybaplaya,Campeche,Golfo de México + Caribe,19.64,-90.7
+Campeche,Campeche,Golfo de México + Caribe,19.85,-90.54
+Progreso,Yucatán,Golfo de México + Caribe,21.3,-89.67
+Puerto Juárez - Cancún,Quintana Roo,Golfo de México + Caribe,21.18,-86.8
+Puerto Morelos,Quintana Roo,Golfo de México + Caribe,20.84,-86.87
+Cozumel,Quintana Roo,Golfo de México + Caribe,20.5,-86.96
+Chetumal,Quintana Roo,Golfo de México + Caribe,18.5,-88.29

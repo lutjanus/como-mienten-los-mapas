@@ -1,0 +1,20 @@
+paso,fuente,registros
+raw,OBIS,1036605
+raw,GBIF,1473224
+Animalia,OBIS,824533
+sin ausencias,OBIS,824533
+sin fósiles ni vivos,OBIS,824516
+con año 1800–2026,OBIS,725437
+coordenadas válidas,OBIS,725437
+sin coordenadas en grados enteros,OBIS,722565
+incertidumbre ≤20 km o sin dato,OBIS,680177
+sin ausencias,GBIF,1462848
+sin fósiles ni vivos,GBIF,1439550
+con año 1800–2026,GBIF,1345446
+coordenadas válidas,GBIF,1345446
+sin coordenadas en grados enteros,GBIF,1341390
+incertidumbre ≤20 km o sin dato,GBIF,1294307
+taxón marino (género en OBIS o filo marino),GBIF,941675
+en celdas de estudio de la ZEE,OBIS,405563
+en celdas de estudio de la ZEE,GBIF,690505
+"fusión sin duplicados (nombre, coord. 0.01°, fecha)",ALL,583916
