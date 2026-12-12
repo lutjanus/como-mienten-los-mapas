@@ -1,0 +1,44 @@
+# Metadatos de cita del repositorio. GitHub los muestra en el botón «Cite this repository»
+# y Zenodo los usa para el registro con DOI de cada release.
+# Pendiente antes del primer release: agregar el ORCID de cada autor (quitar el # de la línea orcid)
+# y confirmar el orden de autores.
+cff-version: 1.2.0
+message: "Si usas este código o sus resultados, cítalo como se indica abajo."
+type: software
+title: "Cómo mienten los mapas de biodiversidad marina: naturaleza, dinero y acceso en la cartografía de los registros de México (código y resultados)"
+abstract: >-
+  Código y resultados para reproducir el análisis de los registros de fauna marina
+  de OBIS y GBIF en la plataforma continental e insular de México (0–200 m, celdas de 0.1°).
+  Incluye la descarga y limpieza de los registros, los predictores ambientales y de
+  dinero y acceso, los modelos binomiales negativos con partición de la devianza,
+  mapas de eigenvectores de Moran y validación cruzada por bloques espaciales,
+  la detección de puntos de quiebre en la serie anual, y las tablas y figuras del manuscrito.
+authors:
+  - family-names: "Ramírez Chávez"
+    given-names: "Eduardo Juventino"
+    affiliation: "Departamento de Hidrobiología, Universidad Autónoma Metropolitana, Unidad Iztapalapa, Ciudad de México, México"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "Granja-Fernández"
+    given-names: "Rebeca"
+    affiliation: "Departamento de Hidrobiología, Universidad Autónoma Metropolitana, Unidad Iztapalapa, Ciudad de México, México"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "López-Pérez"
+    given-names: "Ramón Andrés"
+    affiliation: "Centro de Investigaciones Biológicas del Noroeste (CIBNOR), La Paz, Baja California Sur, México"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/lutjanus/como-mienten-los-mapas"
+license: MIT
+version: "1.0.0"
+keywords:
+  - biodiversidad marina
+  - sesgo de muestreo
+  - OBIS
+  - GBIF
+  - cartografía
+  - México
+  - plataforma continental
+  - ciencia ciudadana
+  - partición de la devianza
+  - biodiversity
+  - sampling bias
+  - marine biodiversity
