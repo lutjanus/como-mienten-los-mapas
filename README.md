@@ -1,5 +1,7 @@
 # Cómo mienten los mapas de biodiversidad marina
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25137705.svg)](https://doi.org/10.5281/zenodo.25137705)
+
 Código para reproducir el análisis del manuscrito **«Cómo mienten los mapas de biodiversidad marina: naturaleza, dinero y acceso en la cartografía de los registros de México»**.
 
 El análisis reúne los registros de fauna marina de OBIS y GBIF en la zona económica exclusiva de México, los asigna a celdas de 0.1° de la plataforma (0–200 m, con costa, islas y bancos) y mide cuánto de su distribución explican el ambiente y cuánto el dinero y el acceso. Usa modelos binomiales negativos con partición de la devianza, mapas de eigenvectores de Moran, validación cruzada por bloques espaciales y detección de puntos de quiebre en la serie anual.
@@ -113,7 +115,11 @@ GBIF derived dataset: *[agregar aquí el DOI cuando se registre]*.
 
 ## Cómo citar
 
-*[Agregar la cita del artículo y el DOI de Zenodo cuando estén disponibles.]*
+Código y resultados:
+
+> Ramírez-Chávez, E. J., Granja-Fernández, R. y López-Pérez, R. A. (2026). *Cómo mienten los mapas de biodiversidad marina: naturaleza, dinero y acceso en la cartografía de los registros de México (código y resultados)* (v1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25137705
+
+Artículo: *[agregar la cita cuando se publique]*.
 
 ## Licencia
 
