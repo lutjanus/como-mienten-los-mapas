@@ -111,7 +111,11 @@ OBIS y GBIF se actualizan continuamente, así que una descarga nueva dará conte
 
 ## Datos de GBIF
 
-GBIF derived dataset: *[agregar aquí el DOI cuando se registre]*.
+Los registros de GBIF que entraron al análisis (572 datasets, 305,448 registros) están registrados como *derived dataset*; cítalos así:
+
+> GBIF.org (14 December 2026) Filtered export of GBIF occurrence data. https://doi.org/10.15468/dd.mphnvf
+
+La lista de datasets y registros por dataset está en `resultados/gbif_datasetkeys_usados.csv`.
 
 ## Cómo citar
 
